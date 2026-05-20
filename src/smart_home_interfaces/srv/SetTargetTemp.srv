@@ -1,0 +1,6 @@
+# Request
+float32 target_temp
+---
+# Response
+bool success
+string message
